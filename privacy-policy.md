@@ -1,4 +1,4 @@
-# SHAOSE — File & Virus Security Center (v3.1.0.0)
+# SHAOSE — File & Virus Security Center (v3.3.0.0)
 
 SHAOSE is a 100% offline, native Windows 10 and Windows 11 security station, file/folder lock unlocker, local virus scanner, photo privacy cleaner, program uninstaller, and damaged file repair suite built with .NET 10 LTS and WPF.
 
