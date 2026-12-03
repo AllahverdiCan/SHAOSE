@@ -6,7 +6,7 @@ SHAOSE is a 100% offline, native Windows 10 and Windows 11 security station, fil
 - **Publisher / Developer:** ALLAHVERDİ CAN
 - **Microsoft Store Package Identity:** `ALLAHVERDCAN.SHAOSE`
 - **Publisher ID:** `CN=80F86ABB-4ABB-4524-A032-0CE77FF05712`
-- **Package Version:** `3.1.0.0`
+- **Package Version:** `3.3.0.0`
 - **Architecture:** Windows 10 / Windows 11 x64 Native Desktop Application (`.NET 10 LTS`, `UseWPF=true`)
 - **Official YouTube Channel:** https://www.youtube.com/@ALLAHVERDICAN
 
