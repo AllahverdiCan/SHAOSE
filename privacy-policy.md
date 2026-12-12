@@ -1,4 +1,4 @@
-# SHAOSE — File & Virus Security Center (v3.3.0.0)
+# SHAOSE — File & Virus Security Center (v3.3.1.0)
 
 SHAOSE is a 100% offline, native Windows 10 and Windows 11 security station, file/folder lock unlocker, local virus scanner, photo privacy cleaner, program uninstaller, and damaged file repair suite built with .NET 10 LTS and WPF.
 
@@ -6,14 +6,14 @@ SHAOSE is a 100% offline, native Windows 10 and Windows 11 security station, fil
 - **Publisher / Developer:** ALLAHVERDİ CAN
 - **Microsoft Store Package Identity:** `ALLAHVERDCAN.SHAOSE`
 - **Publisher ID:** `CN=80F86ABB-4ABB-4524-A032-0CE77FF05712`
-- **Package Version:** `3.3.0.0`
+- **Package Version:** `3.3.1.0`
 - **Architecture:** Windows 10 / Windows 11 x64 Native Desktop Application (`.NET 10 LTS`, `UseWPF=true`)
 - **Official YouTube Channel:** https://www.youtube.com/@ALLAHVERDICAN
 
 ## Core Features
 - **Simple Mode Security Station:** 2-column drag-and-drop file/folder triage, command-line "Open With" support, one-click Quick System Scan, and one-click Downloads folder virus scan.
 - **Module 1 — Locked File & Folder Unlocker:** Detects apps holding files or folders via Windows Restart Manager (`rstrtmgr.dll`), safely unlocks handles, schedules stubborn system locks for deletion on restart (`MoveFileExW`), removes 260+ char paths (`\\?\`), and provides transparent full-file or fast 32 MB 3-pass shredding.
-- **Module 2 — Virus & Security Scanner:** Runs Quick System Scans (`-ScanType 1` / `Start-MpScan`), Downloads scans, and single-file checks via local Windows Defender (`MpCmdRun.exe`), verifies X.509 digital publishers, and catches hidden double-extension / RTLO spoofing.
+- **Module 2 — Virus & Security Scanner:** Runs Quick System Scans (`-ScanType 1` / `Start-MpScan`), Downloads scans, and single-file checks via local Windows Defender (`MpCmdRun.exe`) with full cancellation support, verifies X.509 digital publishers, and catches hidden double-extension / RTLO spoofing.
 - **Module 3 — Program Uninstaller & Leftover Cleaner:** Side-by-side 64-bit/32-bit app uninstaller and system-protected orphan leftover cleaner (`AppData`, `LocalAppData`, `ProgramData`) moving folders safely to the Windows Recycle Bin.
 - **Module 4 — Photo Privacy & Damaged File Repair:** Strips hidden GPS/EXIF/XMP metadata from JPEG, PNG, and WebP photos non-destructively, repairs damaged JPEG/PNG/MP4 headers, and rescues intact files from damaged ZIP/Office archives.
 
